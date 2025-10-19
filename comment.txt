@@ -1,0 +1,71 @@
+# 1:
+ To install Gemini CLI
+npm install -g @google/gemini-cli
+ verify
+gemini --version
+
+# 2:
+ to start gemini cli
+
+gemini    or   To exit ( Ctrl+C )
+
+# 3:
+To install MCP server update the code in
+
+"""
+{
+  "ide": {
+    "hasSeenNudge": true
+  },
+  "security": {
+    "auth": {
+      "selectedType": "oauth-personal"
+    }
+  },
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp",
+        "--api-key",
+        "YOUR_CONTEXT7_API_KEY"
+      ]
+    }
+  }
+}
+
+
+"""
+# 4:
+To check MCP server
+gemini mcp list
+
+# 5:
+To show tools
+/mcp
+
+# 6:
+Set your YOUR_CONTEXT7_API_KEY in terminal
+
+set CONTEXT7_API_KEY=your-real-api-key
+
+or
+.gemini\settings.json
+
+CONTEXT7_API_KEY=your-real-api-key
+
+7:
+ So gemini --yolo means:
+
+“Run the gemini command with the --yolo flag enabled — skip warnings, confirmations, or safety prompts, and execute directly.”
+
+
+# 8: 
+To run the file 
+
+python -m src.gemini.main
